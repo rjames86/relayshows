@@ -63,7 +63,7 @@
 
 **Network's longest episode:** Sophomore Lit - Episode 93 Mrs. Dalloway (4:32:08)
 
-**Network's shortest episode:** Pod4Ham - Every song from the musical Hamilton - Tony Awards special (0:00:00)
+**Network's shortest episode:** Agents of SMOOCH - Episode 146 Not a Conventional Husband (0:00:00)
 
 ### A Complicated Profession: "Star Wars" on TV
 
@@ -89,7 +89,7 @@
 ### Agents of SMOOCH
 
 **Longest episode:** Episode 66 We're Porn Friends Now (2:25:06)  
-**Shortest episode:** Episode 77 Agency Memo (0:01:23)  
+**Shortest episode:** Episode 146 Not a Conventional Husband (0:00:00)  
 
 ![](../images/Agents%20of%20SMOOCH.png)
 
