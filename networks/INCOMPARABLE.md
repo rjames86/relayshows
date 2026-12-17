@@ -13,6 +13,7 @@
 - [Cartoon Cast](#Cartoon-Cast)  
 - [Chick Flick Fix](#Chick-Flick-Fix)  
 - [Corner of the Sky](#Corner-of-the-Sky)  
+- [Dead Channel - Tuned to Apple TV's "Neuromancer"](#Dead-Channel--Tuned-to-Apple-TVs-Neuromancer)  
 - [Defocused](#Defocused)  
 - [Doctor Who Flashcast](#Doctor-Who-Flashcast)  
 - [Doctor Who: Verity!](#Doctor-Who-Verity)  
@@ -148,6 +149,13 @@
 **Shortest episode:** Welcome to Corner of the Sky (0:02:21)  
 
 ![](../images/Corner%20of%20the%20Sky.png)
+
+### Dead Channel - Tuned to Apple TV's "Neuromancer"
+
+**Longest episode:** Neuromancer, the novel (1:36:44)  
+**Shortest episode:** Neuromancer, the novel (1:36:44)  
+
+![](../images/Dead%20Channel%20-%20Tuned%20to%20Apple%20TV%27s%20%22Neuromancer%22.png)
 
 ### Defocused
 
