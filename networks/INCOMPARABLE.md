@@ -250,7 +250,7 @@
 
 ### Magnum, podcast - revisiting "Magnum P.I."
 
-**Longest episode:** Episode 96 "Memories Are Forever" (S2E5-6) (1:27:42)  
+**Longest episode:** Episode 128 Battle of the Network Stars (1:31:18)  
 **Shortest episode:** Episode 69 Season 4 teaser and Maui relief (0:11:24)  
 
 ![](../images/Magnum%2C%20podcast%20-%20revisiting%20%22Magnum%20P.I.%22.png)
