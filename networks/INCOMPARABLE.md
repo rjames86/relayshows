@@ -152,8 +152,8 @@
 
 ### Dead Channel - Tuned to Apple TV's "Neuromancer"
 
-**Longest episode:** Neuromancer, the novel (1:36:44)  
-**Shortest episode:** Neuromancer, the novel (1:36:44)  
+**Longest episode:** Neuromancer, the novel (1:47:09)  
+**Shortest episode:** Neuromancer, the novel (1:47:09)  
 
 ![](../images/Dead%20Channel%20-%20Tuned%20to%20Apple%20TV%27s%20%22Neuromancer%22.png)
 
